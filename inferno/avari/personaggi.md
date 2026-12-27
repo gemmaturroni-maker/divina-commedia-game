@@ -5,8 +5,8 @@
 In vita hanno diviso il conto al centesimo, anche ai funerali. Adesso devono attraversare un girone in cui tutto ha un prezzo.
 
 - **Partenza:** 6 oboli
-- **Benedizione:** una volta per piano rubano 1 obolo a un'altra squadra. Possono farlo in qualsiasi momento, anche davanti al boss.
-- **Maledizione:** se il maledetto dice "io" o "mio", la squadra perde 1 obolo, al massimo uno per scena. Chiunque può denunciarlo.
+**Benedizione:** fino a 5 volte per piano possono sfidare un'altra squadra che abbia almeno 1 obolo. Entrambe tirano un d20: se gli Avari fanno il numero maggiore, rubano 1 obolo; se perdono, non guadagnano né perdono nulla. In caso di parità si ritira, senza consumare un altro utilizzo.
+**Maledizione:** se i maledetti dicono "io" o "mio", perdono 1 obolo, al massimo 3 per piano. Chiunque può denunciarlo.
 
 ## Pluto
 
