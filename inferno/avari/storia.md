@@ -1,10 +1,10 @@
 # Avari: storia
 
 **Partenza:** 6 oboli.
-**Benedizione:** una volta per piano rubano 1 obolo a un'altra squadra.
-**Maledizione:** se il maledetto dice "io" o "mio", perdono 1 obolo, al massimo uno per scena.
+**Benedizione:** fino a 5 volte per piano possono sfidare un'altra squadra che abbia almeno 1 obolo. Entrambe tirano un d20: se gli Avari fanno il numero maggiore, rubano 1 obolo; se perdono, non guadagnano né perdono nulla. In caso di parità si ritira, senza consumare un altro utilizzo.
+**Maledizione:** se i maledetti dicono "io" o "mio", perdono 1 obolo, al massimo 3 per piano.
 
-**La linea in breve:** per uscire servono 10 oboli, oppure un medaglione che nessuno sa a cosa serva.
+**La linea in breve:** per uscire servono 12 oboli, oppure un medaglione che nessuno sa a cosa serva.
 
 ---
 
@@ -13,8 +13,6 @@
 ### Leggi
 
 > Il sentiero finisce davanti a un cancello d'oro massiccio. Oltre le sbarre c'è il girone degli Avari: gente che ha passato la vita ad accumulare e che ora ha l'eternità per rendersi conto che non serviva.
->
-> Un cartello dice: "Uscita in fondo a destra. Pedaggio: 10 oboli. La Direzione". La firma è svolazzante e illeggibile.
 >
 > Davanti al cancello, seduto su una montagna di monete, c'è un diavoletto. È così magro che gli si contano le costole. Raccoglie una moneta, la morde, sputa un dente. Poi vi vede e comincia a urlare:
 >
@@ -26,7 +24,10 @@
 >
 > Si chiama Pluto. Ripete le stesse parole da settecento anni, e finora tutti hanno annuito e tirato dritto.
 
-### Scelta: lo aiutate o lo ignorate?
+### Scelta
+
+- aiutate
+- ignorate
 
 **Se lo ignorano,** Pluto diventa **neutro**.
 
@@ -38,9 +39,9 @@
 
 La squadra ha 2 minuti e **una sola risposta**. Il master può rileggere le parole di Pluto una volta.
 
-**Se capiscono che vuole da mangiare:** +3 oboli e Pluto diventa **amico**.
+**Se capiscono che vuole da mangiare:** +1 obolo e Pluto diventa **amico**.
 
-> Pluto smette di urlare. Gli trema il labbro. "Pape," sussurra. "Pape." Qualcuno gli allunga un tozzo di pane e lui lo mangia piangendo. Poi vi riempie le mani di monete: per lui sono solo pietre che fanno male ai denti.
+> Pluto smette di urlare. Gli trema il labbro. "Pape," sussurra. "Pape." Qualcuno gli allunga un tozzo di pane e lui lo mangia piangendo. Poi vi mette in mano una moneta: per lui è solo una pietra che fa male ai denti. Guadagnate 1 obolo e Pluto diventa amico.
 
 **Se sbagliano:** Pluto diventa **nemico**.
 
@@ -49,10 +50,6 @@ La squadra ha 2 minuti e **una sola risposta**. Il master può rileggere le paro
 ### Solo master
 
 - **Soluzione:** "pape" è *pappa*. Morde le monete per fame e, come re Mida, ha tutto l'oro del mondo e niente da mangiare. Vale qualsiasi risposta che indichi cibo o fame.
-- Il significato vero del verso di Dante è ancora discusso: questa spiegazione è inventata per il gioco.
-- Durante i 2 minuti puoi aprire la scena della squadra successiva.
-
-**Vai a:** scena 2
 
 ---
 
@@ -62,7 +59,7 @@ La squadra ha 2 minuti e **una sola risposta**. Il master può rileggere le paro
 
 > Oltre il cancello si apre una valle piena di statue. Raffigurano tutte lo stesso uomo: a cavallo, in toga, a petto nudo, a cavallo e a petto nudo.
 >
-> L'originale è lì sotto, che si ammira. È il Mecenate, grande sostenitore delle arti. In cima a una scala traballante, senza casco e senza corda, uno scultore gli sta rifinendo il mento a sei metri d'altezza. Si chiama Cavillo. Lavora per Mecenate, è in tirocinio non retribuito da 4 secoli. Mecenate afferma che lo paga "In visibilità."
+> L'originale è lì sotto, che si ammira. È Mecenate, grande amante e sostenitore delle arti. In cima a una scala traballante, senza casco e senza corda, uno scultore gli sta rifinendo il mento a sei metri d'altezza. Si chiama Cavillo. Lavora per Mecenate, è in tirocinio non retribuito da 4 secoli. Mecenate afferma che lo paga "In visibilità."
 
 ### Scelta: cosa fate?
 
@@ -72,9 +69,9 @@ La squadra ha 2 minuti e **una sola risposta**. Il master può rileggere le paro
 
 ### Se 1: il calcio alla scala
 
-La squadra riceve **+5 oboli**.
+La squadra riceve **+3 oboli**.
 
-> Cavillo precipita per sei metri scusandosi per il disturbo. Nel silenzio che segue, qualcuno nota che mancavano il casco, l'imbracatura e un contratto. È infortunio sul lavoro. Il Mecenate viene denunciato e deve pagare 10 oboli di indennità.
+> Cavillo precipita per sei metri. Nel silenzio che segue, qualcuno nota che mancavano il casco, l'imbracatura e le altre norma di sicurezza. È infortunio sul lavoro! Mecenate viene denunciato e deve pagare 6 oboli di indennità a Cavillo.
 >
 > Cavillo, ingessato fino al collo, ve ne dà metà. È la prima volta che guadagna qualcosa. "Dovevo cadere prima," dice.
 
@@ -82,7 +79,9 @@ La squadra riceve **+5 oboli**.
 
 **Sfida: la trattativa.** La squadra propone uno stipendio da 1 a 10. Ha 1 minuto e **una sola offerta**.
 
-> Arriva il sindacato, cioè voi. Il Mecenate vi accoglie a braccia aperte: "Adoro i giovani! Ditemi una cifra.
+> Arriva il sindacato, cioè voi. Volete contratttare uno stipendio dignitoso per Cavillo. Il Mecenate vi accoglie a braccia aperte: "Adoro i giovani! Soprattutto quando costano poco. Ditemi una cifra."
+>
+> Dovete chiedere uno stipendio da 1 a 10 oboli. Avete un minuto per decidere e potete fare una sola offerta: deve bastare a Cavillo per vivere, ma se chiedete troppo Mecenate potrebbe licenziarlo.
 
 | Offerta | Esito | Ricompensa |
 |---|---|---|
@@ -96,9 +95,9 @@ La squadra riceve **+5 oboli**.
 
 **Da 4 a 6:**
 
-> Il Mecenate impallidisce, suda, firma. Dopo quattro secoli Cavillo ha uno stipendio. Non sa cosa dire, così si sfila dal collo un medaglione con incise due lettere: FI.
+> Il Mecenate impallidisce, suda, firma. Dopo quattro secoli Cavillo ha uno stipendio. Non sa cosa dire e come ringraziarvi, così si sfila dal collo un medaglione con incise due lettere: FI.
 >
-> "Me l'ha commissionato un cliente, tanto tempo fa. Pagava in visibilità anche lui. Tenetelo voi."
+> "Non posso ancora ringraziarvi con del denaro, ma vi prego prendete questo medaglione. Me l'ha commissionato un cliente, tanto tempo fa. Pagava in visibilità anche lui. Tenetelo voi."
 
 **Da 7 a 10:**
 
@@ -112,7 +111,7 @@ Nessuna ricompensa.
 
 ### Solo master
 
-- Il Mecenate accetta al massimo 6. I due indizi lasciano aperti i numeri da 4 a 7: solo il 7 è una trappola.
+- Il Mecenate accetta al massimo 6.
 - Se chiedono cosa significa FI, Cavillo non lo sa. Non aggiungere altro.
 
 **Vai a:** scena 3
@@ -123,25 +122,24 @@ Nessuna ricompensa.
 
 ### Leggi
 
-> La valle si interrompe di colpo. Davanti a voi c'è una gola piena di monete, così profonda che non se ne vede il fondo. Dovrebbe esserci un ponte. C'è un cartello: "Lavori in corso dal 1971".
+> La valle delle statue si interrompe di colpo. Davanti a voi c'è una gola piena di monete. Dovrebbe esserci un ponte. C'è un cartello: "Lavori in corso dal 1971".
 >
-> Restano due strade. A sinistra, un sentiero sale sul fianco di un vulcano che erutta monete fuse.
+> Restano due strade. A sinistra, un sentiero sale sul fianco di un vulcano che erutta oro fuso.
 >
-> A destra aspetta un traghetto. Il traghettatore si volta. Gli manca qualche dente. È Pluto: con un lavoro solo, qui sotto, non ci campa nessuno.
+> A destra aspetta un traghetto. Il traghettatore si volta. Gli manca qualche dente. È Pluto! Fa anche il traghettatore. Con un lavoro solo, qui sotto, non ci campa nessuno.
 
 ### Scelta: traghetto o Vulcano?
 
-Il master dice il prezzo del traghetto **prima** che la squadra decida.
-
 | Pluto è | Prezzo | Leggi |
 |---|---|---|
-| **Amico** | Gratis | "Pape!" urla Pluto, e vi fa spazio. Ha ancora le briciole sul mento. |
-| **Neutro** | 2 oboli | Pluto vi indica la tariffa. Per lui siete clienti. |
-| **Nemico** | 4 oboli | Pluto vi riconosce. Cancella la tariffa con l'unghia e ne scrive un'altra. |
+| **Amico** | Gratis | "Pape!" urla Pluto appena vi riconosce. Ha ancora le briciole sul mento. Vi fa spazio sul traghetto e copre il tariffario con una mano. "Per voi, gratis. Salite, amici!" |
+| **Neutro** | 2 oboli | Pluto vi guarda senza riconoscervi, poi batte un dito sul tariffario. "Due oboli per tutta la squadra. Si paga prima di salire." Tende la mano e aspetta, contando le dita. |
+| **Nemico** | 4 oboli | Pluto vi riconosce e smette di sorridere. Il tariffario dice 2 oboli per tratta. Cancella la tariffa con l'unghia e scrive un quattro bello grosso. "Quattro oboli per la squadra. Altrimenti c'è il vulcano" |
 
+#### Se: Traghetto
 Se scelgono il traghetto, pagano e arrivano dall'altra parte. Chi non può pagare passa dal Vulcano.
 
-### Dado: il Vulcano
+#### Se: Vulcano. Dado
 
 Uno della squadra tira il d20.
 
@@ -149,13 +147,13 @@ Uno della squadra tira il d20.
 
 > Una colata vi prende in pieno. Voi state bene, ma una tasca si è bruciata. Perdete 3 oboli.
 
-**8-14: non succede niente.**
+**8-15: non succede niente.**
 
-> Il Vulcano borbotta, si gonfia, ci ripensa. Passate in punta di piedi, puzzando di zolfo.
+> Il Vulcano borbotta, si gonfia, ci ripensa. Passate in punta di piedi, sani e salvi.
 
-**15-20: +4 oboli.**
+**16-20: +4 oboli.**
 
-> Il Vulcano esplode e piovono monete. Per un istante, l'Inferno sembra un posto ben amministrato.
+> Il Vulcano esplode e piovono monete. Ne raccogliete 4. Guadagnate 4 oboli.
 
 ### Solo master
 
@@ -171,17 +169,17 @@ Uno della squadra tira il d20.
 
 > In fondo al girone, dove dovrebbero esserci le fiamme, c'è un prato all'inglese. Poi una villa bianca, con colonne, fontane e cactus finti. Da qualche parte suona un pianoforte.
 >
-> Sulla soglia vi aspetta un uomo in accappatoio, abbronzato come può esserlo solo chi vive accanto al fuoco. Allarga le braccia. "Buonaseraaaa". È Silvio Berlusconi.
+> Sulla soglia vi aspetta un uomo in accappatoio, abbronzato come può esserlo solo chi vive accanto al fuoco. Allarga le braccia. "Benvenuti". È Silvio Berlusconi.
 >
-> "Finalmente dei giovani! Qui l'età media è settecento anni. Sapete, mi avevano condannato all'Inferno. Dopo una settimana era mio."
+> "Finalmente dei giovani! Qui l'età media è settecento anni. Quando sono arrivato mi hanno detto: 'Cavaliere, qui dovrà soffrire per l'eternità.' Ho rilevato due fornaci e messo i diavoli a partita IVA. Adesso tutto il girone è mio. Ho fiuto per gli affari."
 >
-> Indica un cancelletto in fondo al giardino. "L'uscita è là ed è mia anche quella. Sono 10 oboli."
+> Indica un cancelletto in fondo al giardino. "L'uscita per il purgatorio è là ed è mia anche quella. Se volete passare sono 12 oboli."
 
-### Se hanno il Medaglione
+### Se: hanno il Medaglione
 
 **Passano gratis.**
 
-> Berlusconi si ferma. Fissa il medaglione che portate al collo. Si avvicina, sfiora le due lettere con un dito.
+> Berlusconi si ferma e vi guarda meglio. Fissa il medaglione che portate al collo. Si avvicina, sfiora le due lettere con un dito.
 >
 > "FI," sussurra. "Forza Italia."
 >
@@ -191,7 +189,13 @@ Uno della squadra tira il d20.
 
 ### Se non hanno il Medaglione
 
-**Se hanno 10 oboli, pagano e passano.**
+**Trattativa: il prestito.** Se agli Avari mancano degli oboli, possono farseli prestare.
+
+> Berlusconi guarda le vostre tasche. "Vi manca qualcosa? Ragazzi, bisogna far girare l'economia! Avete due minuti: trovate qualcuno che creda in voi. E soprattutto che vi faccia credito."
+Gli Avari hanno **2 minuti** per convincere un'altra squadra a prestarglieli. Le condizioni le decide chi presta.
+Possono rubare la benedizione, chiedere un restituzione con interessi, chiedere una sostituzione per una sfida fisica, ecc..
+
+**Se hanno almeno 12 oboli, ne pagano 12 e passano.**
 
 > Berlusconi conta le monete una per una, sorridendo. "Vedete? Tutti dicono che i soldi non fanno la felicità. Però aprono i cancelli." Il cancelletto si apre.
 
@@ -199,41 +203,14 @@ Uno della squadra tira il d20.
 
 > Berlusconi conta le monete. Le riconta. Vi mette una mano sulla spalla, con sincero affetto.
 >
-> "Ragazzi, non bastano. Però mi siete simpatici, e mi servono dei camerieri." Vi porge una giacca bianca. "Per lo stipendio non preoccupatevi: qui passa un sacco di gente importante. Saranno generosi con le mance."
+> "Ragazzi, non bastano. Però mi siete simpatici, e mi servono dei camerieri." Vi porge una giacca bianca. "Vi interessa uno stage?"
 
 ### Solo master
 
-- Prima di dichiararli eliminati, controlla se hanno ancora la benedizione: 1 obolo rubato può bastare.
-- **Per rendere il boss più difficile,** Berlusconi alza il pedaggio a 12: "Il cartello è vecchio. C'è stata l'inflazione."
+- Prima di dichiararli eliminati, ricorda di usare la benedizione
+- **Prezzo fisso:** 12 oboli per tutta la partita, anche dopo la trattativa.
+- **Bilanciamento:** l'obiettivo è circa il 50% di passaggi nelle partite giocate con questa linea, prima del ripescaggio. Il medaglione garantisce ancora il passaggio; prestiti generosi e molte vittorie con la benedizione possono aumentare la percentuale. La taratura va verificata con una prova di gioco.
 
 **Fine della linea.** Gli oboli avanzati li portano in Purgatorio.
 
 ---
-
-## Proposta: gli incroci con le altre squadre
-
-Sono da confermare e non servono a far funzionare la linea.
-
-### Collaborazione, scena 4: il prestito
-
-Se agli Avari mancano degli oboli, hanno 1 minuto per farseli prestare da un'altra squadra. Le condizioni le decide chi presta.
-
-- **Se trovano un accordo,** pagano e passano. In Purgatorio devono restituire il doppio.
-- **Se nessuno si fida,** sono eliminati.
-
----
-
-## Solo master: l'equilibrio degli oboli
-
-Probabilità di pagare il pedaggio da 10 **senza Medaglione**, scegliendo la strada migliore. Non considera la maledizione, i prestiti e il braccio di ferro.
-
-| Pluto | Cavillo | Oboli al Burrone | Senza benedizione | Usando la benedizione |
-|---|---|---|---|---|
-| Amico | Calcio alla scala | 14 | 100% | 100% |
-| Amico | Nessuna ricompensa | 9 | 30% | 100% |
-| Neutro | Calcio alla scala | 11 | 65% | 100% |
-| Neutro | Nessuna ricompensa | 6 | 30% | 30% |
-| Nemico | Calcio alla scala | 11 | 65% | 65% |
-| Nemico | Nessuna ricompensa | 6 | 30% | 30% |
-
-Con il Medaglione si passa sempre. In quel caso Pluto conta per quanti oboli restano per il Purgatorio.
